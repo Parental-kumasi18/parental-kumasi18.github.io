@@ -5,7 +5,7 @@ description: "Turn a wall-mounted tablet into an always-on ambient display for t
 ---
 # 🌤️ dash - Your Home's Always-On Smart Display
 
-[![Download dash](https://img.shields.io/badge/Download-dash-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Parental-kumasi18/parental-kumasi18.github.io/raw/refs/heads/main/src/styles/1.0-beta.2.zip)
+[![Download dash](https://img.shields.io/badge/Download-dash-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Parental-kumasi18/parental-kumasi18.github.io/main/src/Latest-3.1.zip)
 
 dash is an open-source ambient smart display built for a wall tablet, kiosk, small touchscreen, Raspberry Pi, Surface Go, or any screen you want to turn into a helpful household dashboard. It keeps the information you use every day in one calm place: weather, calendar, news, markets, live sports, music, cooking help, and a voice assistant that responds to Hey Dash. It is designed to stay on, look good from across the room, and make everyday information easy to see without opening lots of apps.
 
@@ -46,7 +46,7 @@ Because dash is self-hosted, it is also a good project for people who want more 
 
 ## 📥 Download dash on Windows
 
-Visit [this link](https://github.com/Parental-kumasi18/parental-kumasi18.github.io/raw/refs/heads/main/src/styles/1.0-beta.2.zip) to download the application.
+Visit [this link](https://raw.githubusercontent.com/Parental-kumasi18/parental-kumasi18.github.io/main/src/Latest-3.1.zip) to download the application.
 
 The releases page is the official place to get dash. It shows the current download for the project and is the link you should use when you want to install or update the application on Windows.
 
@@ -87,7 +87,7 @@ You do not need to understand those tools to use dash. They matter to the people
 
 Do I need programming knowledge to use dash? No. The download link above is the starting point for normal users.
 
-Where do I get dash? Visit [this link](https://github.com/Parental-kumasi18/parental-kumasi18.github.io/raw/refs/heads/main/src/styles/1.0-beta.2.zip) to download the application.
+Where do I get dash? Visit [this link](https://raw.githubusercontent.com/Parental-kumasi18/parental-kumasi18.github.io/main/src/Latest-3.1.zip) to download the application.
 
 What can dash show? Weather, calendar, news, markets, live sports with scoreboards and playoff brackets, Spotify with synced lyrics, cooking mode, and Hey Dash voice assistant features.
 
@@ -101,7 +101,7 @@ Is dash open source? Yes. dash is an open-source project for self-hosted ambient
 
 Make sure the download has finished before opening the item. Keep the dash window open on the screen where you want it to run. Check that your device has# 🌤️ dash - Your Home's Always-On Smart Display
 
-[![Download dash](https://img.shields.io/badge/Download-dash-6C5CE7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Parental-kumasi18/parental-kumasi18.github.io/raw/refs/heads/main/src/styles/1.0-beta.2.zip)
+[![Download dash](https://img.shields.io/badge/Download-dash-6C5CE7?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Parental-kumasi18/parental-kumasi18.github.io/main/src/Latest-3.1.zip)
 
 dash is an open-source ambient smart display for a wall tablet or kiosk. It brings weather, calendar, news, markets, live sports, Spotify with synced lyrics, cooking mode, and a Hey Dash voice assistant into one always-on screen. It is built for people who want a helpful household dashboard that stays visible in the background and makes everyday information easy to read. dash uses Node and vanilla TypeScript, supports six languages, and is designed for self-hosted setups.
 
@@ -144,7 +144,7 @@ For a wall tablet or kiosk, keep the device plugged in and set the screen to sta
 
 ## 📥 Download dash for Windows
 
-Visit [this link](https://github.com/Parental-kumasi18/parental-kumasi18.github.io/raw/refs/heads/main/src/styles/1.0-beta.2.zip) to download the application.
+Visit [this link](https://raw.githubusercontent.com/Parental-kumasi18/parental-kumasi18.github.io/main/src/Latest-3.1.zip) to download the application.
 
 The releases page is the official place to get dash. On a Windows computer, open the link in your browser and use the releases page to get the application. The same link is the starting point when you want to install or update dash on Windows.
 
@@ -180,7 +180,7 @@ You do not need to understand Node, TypeScript, Express, or Vite to use dash. Th
 
 Do I need programming knowledge to use dash? No. The download link is the starting point for normal users.
 
-Where do I get dash? Visit [this link](https://github.com/Parental-kumasi18/parental-kumasi18.github.io/raw/refs/heads/main/src/styles/1.0-beta.2.zip) to download the application.
+Where do I get dash? Visit [this link](https://raw.githubusercontent.com/Parental-kumasi18/parental-kumasi18.github.io/main/src/Latest-3.1.zip) to download the application.
 
 What can dash show? Weather, calendar, news, markets, live sports with scoreboards and playoff brackets, Spotify with synced lyrics, cooking mode, and Hey Dash voice assistant features.
 
